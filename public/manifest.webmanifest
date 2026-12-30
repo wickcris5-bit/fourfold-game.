@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Fourfold — Friends Trick Game",
+  "short_name": "Fourfold",
+  "description": "A private four-player trick-taking card game for friends.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101b1a",
+  "theme_color": "#10392f",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
